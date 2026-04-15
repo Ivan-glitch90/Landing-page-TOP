@@ -1,0 +1,199 @@
+/*This line helps with unexpected sizing issues as layouts get more complex */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: #1f2937;
+    padding: 10px;
+    font-size: 24px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.links{
+    display: flex;
+    gap: 10px;
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+.hero{
+    display: flex;
+    padding: 48px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2937;
+}
+
+.sub{
+    display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+    gap: 10px;
+}
+
+.sub .text{
+    display: flex;
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.sub .subtext{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+
+
+.button {
+  align-self: flex-start;
+  background-color: #3882f6;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.imagen {
+  display: flex;
+  width: 300px;
+  height: 200px;
+  background-color: #6b7280;
+  border-radius: 8px;
+  flex-shrink: 0;           /* stops it squishing */
+  justify-content: center;    /* center horizontally */
+  align-items: center;        /* center vertically */
+  color: white;
+  font-size: 14px;
+
+}
+
+.random{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 48px;
+    
+}
+.subrandom{
+    display: flex;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+}
+.cubes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    
+    
+}
+
+.cube{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  justify-content: center;
+  
+  
+}
+
+.holder{
+    display: flex;
+    height: 100px;
+    width: 100px;
+    border-radius: 6px;
+    border: 2px solid#3882f6;
+    background-color: #e5e7eb;
+    padding: 10px;
+    align-items: center;
+    
+    
+}
+
+.holdertext{
+  padding: 10px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.quote{
+    display: flex;
+    background-color: #e5e7eb;
+    padding: 100px 100px;
+
+
+}
+
+.quotext{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15px;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    
+}
+
+.author{
+    display: flex;
+    justify-content: end;
+    padding: 15px;
+}
+
+.action{
+    padding: 70px 70px;
+    
+   
+}
+
+.call{
+    display: flex;
+    justify-content: space-between;
+    border-radius: 8px;
+    background-color: #3882f6;
+    padding: 50px 50px;
+
+}
+
+.call-text{
+    display: flex;
+    flex-direction: column;
+    color: #f9faf8;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.call-text .subcall{
+    font-size: small;
+
+}
+.qbutton{
+    display: flex;
+    align-self: flex-end;
+    background-color: #3882f6;
+    color: white;
+    border: solid white;
+    padding: 5px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    background-color: #1f2937;
+    padding: 15px;
+    color: #e5e7eb;
+}
